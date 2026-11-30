@@ -1,13 +1,13 @@
 {
   "mainQuest": {
-    "title": "HTB CPTS",
+    "title": "Splunk - Certified Cybersecurity Defense Analyst",
     "status": "In Progress...",
-    "description": "Working my way through the penetration testing path."
+    "description": "Currently working my way toward the certification."
   },
   "sideQuests": [
     {
-      "title": "NeoPheme",
-      "description": "Personal cybersecurity news dashboard: n8n + AI that collects, ranks, and summarizes daily security news."
+      "title": "University",
+      "description": "Surviving. Barely."
     },
     {
       "title": "Crime and Punishment",
