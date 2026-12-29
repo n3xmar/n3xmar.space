@@ -63,5 +63,9 @@
     "title": "MeerWatch - A personal cybersecurity news dashboard",
     "done": true,
     "link": "https://n3xmar.space/projects/meerwatch/"
+  },
+  {
+    "title": "Security+",
+    "done": false
   }
 ]
